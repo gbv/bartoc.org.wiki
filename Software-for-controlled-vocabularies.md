@@ -32,3 +32,5 @@
 * SISSVoc
 * Cocoda
 * jskos-server
+* [OpenTheso](https://opentheso.hypotheses.org/)
+* [qSKOS](https://github.com/cmader/qSKOS/)
