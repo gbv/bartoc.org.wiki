@@ -1,4 +1,19 @@
-*This list is being build to become more structured. Please add content!*
+This wiki page is be used to collect basic information about software for controlled vocabularies. *Feel free to add, update and extend!*
+
+## What belongs into the list?
+
+* The software should be primarily for editing, viewing and/or analyzing controlled vocabularies
+* Software limited to RDF Ontologies only is not included
+* Each software is cataloged with
+  * Name
+  * URL: homepage
+  * OS: operating system or "Web" if it's a web application
+  * edit: whether vocabularies can be modified with the software
+  * api: whether the software provides an API
+  * language: programming language (if known)
+  * license: Open Source License (if it's Open Source)
+  * repository: Link to source code repository (if available)
+  * update: Year of latest update of the software
 
 ## Existing lists
 
@@ -6,33 +21,32 @@
 * [Open Source web applications for Knowledge Organization Systems](https://coli-conc.gbv.de/publications/tr7.html) (2016)
 * [W3C SKOS Implementation Report](https://www.w3.org/2006/07/SWD/SKOS/reference/20090315/implementation.html) (2009) - the first one, now quite outdated but could be useful as reference
 
-## Properties
-
-* Name
-* Homepage URL
-* Link to source code repository
-* ...
-
 ## Individual software
 
-* Semantic MediaWiki
-* Wikibase  
-* TemaTres  
-* iQvoc 
-* SKOS Editor
-* Ginco 
-* VocBench  
-* Web Protégé
-* SKOSjs
-* VoCol 
-* OpenSKOS  
-* Django Controlled Vocabularies
-* Skosmos
-* SKOS Play 
-* SISSVoc
+| Name & URL | OS | edit | api | language | license | repository |update |
+|--|--|--|--|--|--|--|--|
+| [Semantic MediaWiki](https://www.semantic-mediawiki.org) | Web | yes | yes | PHP | GPL | https://github.com/SemanticMediaWiki/SemanticMediaWiki/ | 2016 
+| [Wikibase](http://wikiba.se/) | Web | yes | yes | PHP | GPL | [Wikimedia](http://wikiba.se/components/ | 2016 
+| [TemaTres](http://vocabularyserver.com/) | Web | yes | yes | PHP | GPL | https://github.com/tematres/TemaTres-Vocabulary-Server  | 2016 
+| [iQvoc](http://iqvoc.net/) | Web | yes | yes | Ruby | Apache | https://github.com/innoq/iqvoc | 2016 
+| [SKOS Editor](http://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-015-0043-z) | Web | yes | yes | Java | LGPL | https://github.com/Blulab-Utah/SKOSEditor | 2016 
+| [Ginco](http://culturecommunication.github.io/ginco/) | Web | yes | yes | Java | CeCILL | https://github.com/culturecommunication/ginco | 2016 
+| [VocBench](http://vocbench.uniroma2.it/) | Web  | yes | no | Java | ? | [Bitbucket](https://bitbucket.org/art-uniroma2/vocbench  | 2016 
+| [Web Protégé](http://protegewiki.stanford.edu/wiki/WebProtege) | Web | yes | ? | Java | BSD | http://github.com/protegeproject/webprotege | 2015 
+| SKOSjs | Web | yes | no | JavaScript | Apache | https://github.com/tkurz/skosjs | 2014 
+| VoCol | Web | yes | no | JavaScript | MIT | https://github.com/vocol/vocol | 2016 
+| [OpenSKOS](http://openskos.org/) | Web | no | yes | PHP | GPL | https://github.com/OpenSKOS/OpenSKOS | 2016 
+| Django Controlled Vocabularies | Web | no | no | Python | BSD | https://github.com/unt-libraries/django-controlled-vocabularies | 2016 
+| [Skosmos](http://skosmos.org/) | Web | no | yes | PHP | MIT | https://github.com/NatLibFi/Skosmos | 2016 
+| [SKOS Play](http://labs.sparna.fr/skos-play/about) | Web | no | no | Java | CC-BY-SA | https://bitbucket.org/tfrancart/sparna | 2016 
+| [SISSVoc](http://www.sissvoc.info/) | Web | no | yes | XSLT | Apache | https://github.com/SISS/sissvoc | 2015 
+| [ASKOSI](http://www.askosi.org/) | Web | no | ? | Java | GPL | http://www.askosi.org/example/ | 2011 
+
+More to add:
+
 * Cocoda
 * jskos-server
 * [OpenTheso](https://opentheso.hypotheses.org/)
 * [qSKOS](https://github.com/cmader/qSKOS/)
-* Poolparty (assuming this list is also for non-open source?)
 * [SkoHub](https://skohub.io)
+* Poolparty
