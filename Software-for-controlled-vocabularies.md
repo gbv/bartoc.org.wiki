@@ -35,3 +35,4 @@
 * [OpenTheso](https://opentheso.hypotheses.org/)
 * [qSKOS](https://github.com/cmader/qSKOS/)
 * Poolparty (assuming this list is also for non-open source?)
+* [SkoHub](https://skohub.io)
