@@ -25,13 +25,13 @@ This wiki page is be used to collect basic information about software for contro
 
 | Name & URL | OS | edit | api | language | license | repository |update |
 |--|--|--|--|--|--|--|--|
-| [Semantic MediaWiki](https://www.semantic-mediawiki.org) | Web | yes | yes | PHP | GPL | https://github.com/SemanticMediaWiki/SemanticMediaWiki/ | 2016 
-| [Wikibase](http://wikiba.se/) | Web | yes | yes | PHP | GPL | [Wikimedia](http://wikiba.se/components/ | 2016 
-| [TemaTres](http://vocabularyserver.com/) | Web | yes | yes | PHP | GPL | https://github.com/tematres/TemaTres-Vocabulary-Server  | 2016 
-| [iQvoc](http://iqvoc.net/) | Web | yes | yes | Ruby | Apache | https://github.com/innoq/iqvoc | 2016 
-| [SKOS Editor](http://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-015-0043-z) | Web | yes | yes | Java | LGPL | https://github.com/Blulab-Utah/SKOSEditor | 2016 
-| [Ginco](http://culturecommunication.github.io/ginco/) | Web | yes | yes | Java | CeCILL | https://github.com/culturecommunication/ginco | 2016 
-| [VocBench](http://vocbench.uniroma2.it/) | Web  | yes | no | Java | ? | [Bitbucket](https://bitbucket.org/art-uniroma2/vocbench  | 2016 
+| [Semantic MediaWiki](https://www.semantic-mediawiki.org) | Web | yes | yes | PHP | GPL | [GitHub](https://github.com/SemanticMediaWiki/SemanticMediaWiki/) | 2020 
+| [Wikibase](http://wikiba.se/) | Web | yes | yes | PHP | GPL | [Wikimedia](https://gerrit.wikimedia.org/g/mediawiki/extensions/Wikibase) | 2020 
+| [TemaTres](http://vocabularyserver.com/) | Web | yes | yes | PHP | GPL | [GitHub](https://github.com/tematres/TemaTres-Vocabulary-Server)  | 2020 
+| [iQvoc](http://iqvoc.net/) | Web | yes | yes | Ruby | Apache | [GitHub](https://github.com/innoq/iqvoc) | 2020 
+| [VocBench](http://vocbench.uniroma2.it/) | Web  | yes | no | Java | BSD | [Bitbucket](https://bitbucket.org/art-uniroma2/vocbench3/)  | 2020
+| [SKOS Editor](http://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-015-0043-z) | Web | yes | yes | Java | LGPL | [GitHub](https://github.com/Blulab-Utah/SKOSEditor) | 2016 
+| [Ginco](http://culturecommunication.github.io/ginco/) | Web | yes | yes | Java | CeCILL | [GitHub](https://github.com/culturecommunication/ginco) | 2016 
 | [Web Protégé](http://protegewiki.stanford.edu/wiki/WebProtege) | Web | yes | ? | Java | BSD | http://github.com/protegeproject/webprotege | 2015 
 | SKOSjs | Web | yes | no | JavaScript | Apache | https://github.com/tkurz/skosjs | 2014 
 | VoCol | Web | yes | no | JavaScript | MIT | https://github.com/vocol/vocol | 2016 
