@@ -30,7 +30,7 @@ This wiki page is be used to collect basic information about software for contro
 | [Wikibase](http://wikiba.se/) | Web | yes | yes | PHP | GPL | [Wikimedia](https://gerrit.wikimedia.org/g/mediawiki/extensions/Wikibase) | 2020 
 | [TemaTres](http://vocabularyserver.com/) | Web | yes | yes | PHP | GPL | [GitHub](https://github.com/tematres/TemaTres-Vocabulary-Server)  | 2020 
 | [iQvoc](http://iqvoc.net/) | Web | yes | yes | Ruby | Apache | [GitHub](https://github.com/innoq/iqvoc) | 2020 
-| [VocBench](http://vocbench.uniroma2.it/) | Web  | yes | no | Java | BSD | [Bitbucket](https://bitbucket.org/art-uniroma2/vocbench3/)  | 2020
+| [VocBench](http://vocbench.uniroma2.it/) | Web  | yes | yes | Java | BSD | [Bitbucket](https://bitbucket.org/art-uniroma2/vocbench3/)  | 2020
 | [Ginco](http://culturecommunication.github.io/ginco/) | Web | yes | yes | Java | CeCILL | [GitHub](https://github.com/culturecommunication/ginco) | 2016 
 | [Web Protégé](http://protegewiki.stanford.edu/wiki/WebProtege) | Web | yes | [no](https://github.com/protegeproject/webprotege/issues/380) | Java | BSD | [GitHub](http://github.com/protegeproject/webprotege) | 2020 
 | [VoCol](https://www.vocoreg.com/) | Web | yes | no | JavaScript | MIT | [GitHub](https://github.com/vocol/vocol) | 2020
