@@ -43,7 +43,7 @@ This wiki page is be used to collect basic information about software for contro
 | jskos-server | Web | yes | yes | JavaScript | MIT | [GitHub](https://github.com/gbv/jskos-server) | 2020
 | [OpenTheso](https://opentheso.hypotheses.org/) | Web | yes | ? | Java | GPL | [GitHub](https://github.com/miledrousset/Opentheso2) | 2020
 | [SKOS Play](http://labs.sparna.fr/skos-play/about) | Web | no | no | Java | CC-BY-SA | [Bitbucket](https://bitbucket.org/tfrancart/sparna) | 2018 
-| [SISSVoc](http://www.sissvoc.info/) | Web | no | yes | XSLT | Apache | https://github.com/SISS/sissvoc | 2019 
+| [SISSVoc](http://www.sissvoc.info/) | Web | no | yes | XSLT | Apache | [GitHub](https://github.com/SISS/sissvoc) | 2019 
 | [ASKOSI](http://www.askosi.org/) | Web | no | ? | Java | GPL | [Archive](http://www.askosi.org/example/) | 2011 
 
 More to add:
