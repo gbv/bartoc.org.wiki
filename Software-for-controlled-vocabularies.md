@@ -3,6 +3,7 @@ This wiki page is be used to collect basic information about software for contro
 ## What belongs into the list?
 
 * The software should be primarily for editing, viewing and/or analyzing controlled vocabularies
+* Software limited to manage simple terminologies and glossaries are not included
 * Each software is cataloged with
   * Name
   * URL: homepage
@@ -19,6 +20,7 @@ This wiki page is be used to collect basic information about software for contro
 * [Open Source KOS software](https://coli-conc.gbv.de/publications/tr2.html)
 * [Open Source web applications for Knowledge Organization Systems](https://coli-conc.gbv.de/publications/tr7.html) (2016)
 * [W3C SKOS Implementation Report](https://www.w3.org/2006/07/SWD/SKOS/reference/20090315/implementation.html) (2009) - the first one, now quite outdated but could be useful as reference
+* http://recremisi.blogspot.de/p/acrolinxterminology-lifecycle.html and http://term-portal.de/en/software-en/terminology-management.html for terminology software (excluded here)
 
 ## Individual software
 
@@ -34,18 +36,23 @@ This wiki page is be used to collect basic information about software for contro
 | [VoCol](https://www.vocoreg.com/) | Web | yes | no | JavaScript | MIT | [GitHub](https://github.com/vocol/vocol) | 2020
 | [SKOS Editor](http://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-015-0043-z) | Web | yes | yes | Java | LGPL | [GitHub](https://github.com/Blulab-Utah/SKOSEditor) | 2016 
 | SKOSjs | Web | yes | no | JavaScript | Apache | [GitHub](https://github.com/tkurz/skosjs) | 2017 
-| [OpenSKOS](http://openskos.org/) | Web | no | yes | PHP | GPL | https://github.com/OpenSKOS/OpenSKOS | 2016 
-| Django Controlled Vocabularies | Web | no | no | Python | BSD | https://github.com/unt-libraries/django-controlled-vocabularies | 2016 
-| [Skosmos](http://skosmos.org/) | Web | no | yes | PHP | MIT | https://github.com/NatLibFi/Skosmos | 2016 
-| [SKOS Play](http://labs.sparna.fr/skos-play/about) | Web | no | no | Java | CC-BY-SA | https://bitbucket.org/tfrancart/sparna | 2016 
-| [SISSVoc](http://www.sissvoc.info/) | Web | no | yes | XSLT | Apache | https://github.com/SISS/sissvoc | 2015 
-| [ASKOSI](http://www.askosi.org/) | Web | no | ? | Java | GPL | http://www.askosi.org/example/ | 2011 
+| [Skosmos](http://skosmos.org/) | Web | no | yes | PHP | MIT | [GitHub](https://github.com/NatLibFi/Skosmos) | 2020
+| [OpenSKOS](http://openskos.org/) | Web | no | yes | PHP | GPL | [GitHub](https://github.com/OpenSKOS/OpenSKOS) | 2020 
+| Django Controlled Vocabularies | Web | no | no | Python | BSD | [GitHub](https://github.com/unt-libraries/django-controlled-vocabularies) | 2020 
+| [Cocoda](https://coli-conc.gbv.de/cocoda/) | Web | no | no | JavaScript | MIT | [GitHub](https://github.com/gbv/cocoda) | 2020
+| jskos-server | Web | yes | yes | JavaScript | MIT | [GitHub](https://github.com/gbv/jskos-server) | 2020
+| [OpenTheso](https://opentheso.hypotheses.org/) | Web | yes | ? | Java | GPL | [GitHub](https://github.com/miledrousset/Opentheso2) | 2020
+| [SKOS Play](http://labs.sparna.fr/skos-play/about) | Web | no | no | Java | CC-BY-SA | [Bitbucket](https://bitbucket.org/tfrancart/sparna) | 2018 
+| [SISSVoc](http://www.sissvoc.info/) | Web | no | yes | XSLT | Apache | https://github.com/SISS/sissvoc | 2019 
+| [ASKOSI](http://www.askosi.org/) | Web | no | ? | Java | GPL | [Archive](http://www.askosi.org/example/) | 2011 
 
 More to add:
 
-* Cocoda
-* jskos-server
-* [OpenTheso](https://opentheso.hypotheses.org/)
 * [qSKOS](https://github.com/cmader/qSKOS/)
+* [Skosify](http://skosify.readthedocs.io/)
 * [SkoHub](https://skohub.io)
 * Poolparty
+* [atramhasis](http://atramhasis.readthedocs.org/)
+* [HIVE Vocabulary Server](https://github.com/MetadataResearchCenter/hive-mrc)
+* [OntoBee](https://github.com/OntoZoo/ontobee)
+
