@@ -3,7 +3,6 @@ This wiki page is be used to collect basic information about software for contro
 ## What belongs into the list?
 
 * The software should be primarily for editing, viewing and/or analyzing controlled vocabularies
-* Software limited to RDF Ontologies only is not included
 * Each software is cataloged with
   * Name
   * URL: homepage
@@ -30,11 +29,11 @@ This wiki page is be used to collect basic information about software for contro
 | [TemaTres](http://vocabularyserver.com/) | Web | yes | yes | PHP | GPL | [GitHub](https://github.com/tematres/TemaTres-Vocabulary-Server)  | 2020 
 | [iQvoc](http://iqvoc.net/) | Web | yes | yes | Ruby | Apache | [GitHub](https://github.com/innoq/iqvoc) | 2020 
 | [VocBench](http://vocbench.uniroma2.it/) | Web  | yes | no | Java | BSD | [Bitbucket](https://bitbucket.org/art-uniroma2/vocbench3/)  | 2020
-| [SKOS Editor](http://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-015-0043-z) | Web | yes | yes | Java | LGPL | [GitHub](https://github.com/Blulab-Utah/SKOSEditor) | 2016 
 | [Ginco](http://culturecommunication.github.io/ginco/) | Web | yes | yes | Java | CeCILL | [GitHub](https://github.com/culturecommunication/ginco) | 2016 
-| [Web Protégé](http://protegewiki.stanford.edu/wiki/WebProtege) | Web | yes | ? | Java | BSD | http://github.com/protegeproject/webprotege | 2015 
-| SKOSjs | Web | yes | no | JavaScript | Apache | https://github.com/tkurz/skosjs | 2014 
-| VoCol | Web | yes | no | JavaScript | MIT | https://github.com/vocol/vocol | 2016 
+| [Web Protégé](http://protegewiki.stanford.edu/wiki/WebProtege) | Web | yes | [no](https://github.com/protegeproject/webprotege/issues/380) | Java | BSD | [GitHub](http://github.com/protegeproject/webprotege) | 2020 
+| [VoCol](https://www.vocoreg.com/) | Web | yes | no | JavaScript | MIT | [GitHub](https://github.com/vocol/vocol) | 2020
+| [SKOS Editor](http://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-015-0043-z) | Web | yes | yes | Java | LGPL | [GitHub](https://github.com/Blulab-Utah/SKOSEditor) | 2016 
+| SKOSjs | Web | yes | no | JavaScript | Apache | [GitHub](https://github.com/tkurz/skosjs) | 2017 
 | [OpenSKOS](http://openskos.org/) | Web | no | yes | PHP | GPL | https://github.com/OpenSKOS/OpenSKOS | 2016 
 | Django Controlled Vocabularies | Web | no | no | Python | BSD | https://github.com/unt-libraries/django-controlled-vocabularies | 2016 
 | [Skosmos](http://skosmos.org/) | Web | no | yes | PHP | MIT | https://github.com/NatLibFi/Skosmos | 2016 
