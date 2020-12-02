@@ -1,4 +1,6 @@
-This wiki page is be used to collect basic information about software for controlled vocabularies. *Feel free to add, update and extend!*
+This wiki page is be used to collect basic information about software for controlled vocabularies. 
+
+> Feel free to add, update and extend!
 
 ## What belongs into the list?
 
@@ -45,14 +47,13 @@ This wiki page is be used to collect basic information about software for contro
 | [SKOS Play](http://labs.sparna.fr/skos-play/about) | Web | no | no | Java | CC-BY-SA | [Bitbucket](https://bitbucket.org/tfrancart/sparna) | 2018 
 | [SISSVoc](http://www.sissvoc.info/) | Web | no | yes | XSLT | Apache | [GitHub](https://github.com/SISS/sissvoc) | 2019 
 | [ASKOSI](http://www.askosi.org/) | Web | no | ? | Java | GPL | [Archive](http://www.askosi.org/example/) | 2011
-| [SkoHub Vocabs](https://github.com/skohub-io/skohub-vocabs) | Web | yes | no | JavaScript | Apache | [GitHub](https://github.com/skohub-io/skohub-vocabs) | 2020
+| [SkoHub Vocabs](https://github.com/skohub-io/skohub-vocabs) | Web | yes | yes | JavaScript | Apache | [GitHub](https://github.com/skohub-io/skohub-vocabs) | 2020
+| [Skosify](http://skosify.readthedocs.io/) | CLI | no | yes | Python |  MIT | [GitHub](https://github.com/NatLibFi/Skosify) | 2020
 
 More to add:
 
 * [qSKOS](https://github.com/cmader/qSKOS/)
-* [Skosify](http://skosify.readthedocs.io/)
 * Poolparty
 * [atramhasis](http://atramhasis.readthedocs.org/)
 * [HIVE Vocabulary Server](https://github.com/MetadataResearchCenter/hive-mrc)
 * [OntoBee](https://github.com/OntoZoo/ontobee)
-
