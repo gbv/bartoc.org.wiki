@@ -1,4 +1,4 @@
-This wiki page is be used to collect basic information about software for controlled vocabularies. 
+This wiki page (linked from https://bartoc.gbv.de/software) is be used to collect basic information about software for controlled vocabularies. 
 
 > Feel free to add, update and extend!
 
