@@ -50,11 +50,20 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [ASKOSI](http://www.askosi.org/) | Web | no | ? | Java | GPL | [Archive](http://www.askosi.org/example/) | 2011
 | [SkoHub Vocabs](https://github.com/skohub-io/skohub-vocabs) | Web | yes | yes | JavaScript | Apache | [GitHub](https://github.com/skohub-io/skohub-vocabs) | 2020
 | [Skosify](http://skosify.readthedocs.io/) | CLI | no | yes | Python |  MIT | [GitHub](https://github.com/NatLibFi/Skosify) | 2020
+| [PoolParty Thesaurus Server](https://www.poolparty.biz/poolparty-thesaurus-manager) | Web | yes | yes | ? | Closed Source | |
 
 More to add:
 
 * [qSKOS](https://github.com/cmader/qSKOS/)
-* Poolparty
 * [atramhasis](http://atramhasis.readthedocs.org/)
 * [HIVE Vocabulary Server](https://github.com/MetadataResearchCenter/hive-mrc)
 * [OntoBee](https://github.com/OntoZoo/ontobee)
+
+## Related software
+
+The following software products support editing, viewing and/or analyzing controlled vocabularies but not as a core feature. They might be used for controlled vocabularies as well.
+
+| Name & URL | OS | edit | api | language | license | repository |update |
+|--|--|--|--|--|--|--|--|
+| [Aristotle Metadata Registry](http://aristotlemetadata.com/) | Web | yes | yes | Python/Django | Closed Source | [Github](https://github.com/Aristotle-Metadata-Enterprises/) | 2021 
+| [PoolParty Semantic Suite](https://www.poolparty.biz/product-overview) | ? | yes | ? | ? | Closed Source | ? | 
