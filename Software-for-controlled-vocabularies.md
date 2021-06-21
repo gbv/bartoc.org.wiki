@@ -28,6 +28,7 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 
 | Name & URL | OS | edit | api | language | license | repository |update |
 |--|--|--|--|--|--|--|--|
+| [Aristotle Metadata Registry](http://aristotlemetadata.com/) | Web | yes | yes | Python/Django | Closed Source | [Github](https://github.com/Aristotle-Metadata-Enterprises/) | 2021 
 | [Semantic MediaWiki](https://www.semantic-mediawiki.org) | Web | yes | yes | PHP | GPL | [GitHub](https://github.com/SemanticMediaWiki/SemanticMediaWiki/) | 2020 
 | [Wikibase](http://wikiba.se/) | Web | yes | yes | PHP | GPL | [Wikimedia](https://gerrit.wikimedia.org/g/mediawiki/extensions/Wikibase) | 2020 
 | [TemaTres](http://vocabularyserver.com/) | Web | yes | yes | PHP | GPL | [GitHub](https://github.com/tematres/TemaTres-Vocabulary-Server)  | 2020 
