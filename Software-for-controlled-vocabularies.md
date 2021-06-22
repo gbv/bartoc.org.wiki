@@ -63,7 +63,8 @@ More to add:
 
 The following software products support editing, viewing and/or analyzing controlled vocabularies but not as a core feature. They might be used for controlled vocabularies as well.
 
-| Name & URL | OS | edit | api | language | license | repository |update |
+| Name & URL | OS | edit | api | language | license | repository | update |
 |--|--|--|--|--|--|--|--|
 | [Aristotle Metadata Registry](http://aristotlemetadata.com/) | Web | yes | yes | Python/Django | Closed Source | [Github](https://github.com/Aristotle-Metadata-Enterprises/) | 2021 
 | [PoolParty Semantic Suite](https://www.poolparty.biz/product-overview) | ? | yes | ? | ? | Closed Source | ? | 
+| [Apelon TermManager](https://www.apelon.com/solutions/terminology-tooling/termmanager) | Web | mappings | ? | ? | Closed Source |
