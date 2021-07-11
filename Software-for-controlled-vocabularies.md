@@ -49,8 +49,8 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [SISSVoc](http://www.sissvoc.info/) | Web | no | yes | XSLT | Apache | [GitHub](https://github.com/SISS/sissvoc) | 2019 
 | [ASKOSI](http://www.askosi.org/) | Web | no | ? | Java | GPL | [Archive](http://www.askosi.org/example/) | 2011
 | [SkoHub Vocabs](https://github.com/skohub-io/skohub-vocabs) | Web | yes | yes | JavaScript | Apache | [GitHub](https://github.com/skohub-io/skohub-vocabs) | 2020
-| [Skosify](http://skosify.readthedocs.io/) | CLI | no | yes | Python |  MIT | [GitHub](https://github.com/NatLibFi/Skosify) | 2020
-| [PoolParty Thesaurus Server](https://www.poolparty.biz/poolparty-thesaurus-manager) | Web | yes | yes | ? | Closed Source | |
+| [Skosify](http://skosify.readthedocs.io/) | CLI | no | yes | Python | MIT | [GitHub](https://github.com/NatLibFi/Skosify) | 2020
+| [PoolParty Thesaurus Server](https://www.poolparty.biz/poolparty-thesaurus-manager) | Web | yes | yes | Java | Closed Source | |
 
 More to add:
 
