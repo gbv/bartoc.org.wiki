@@ -33,7 +33,7 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [Wikibase](http://wikiba.se/) | Web | yes | yes | PHP | GPL | [Wikimedia](https://gerrit.wikimedia.org/g/mediawiki/extensions/Wikibase) | 2020 
 | [TemaTres](http://vocabularyserver.com/) | Web | yes | yes | PHP | GPL | [GitHub](https://github.com/tematres/TemaTres-Vocabulary-Server)  | 2020 
 | [iQvoc](http://iqvoc.net/) | Web | yes | yes | Ruby | Apache | [GitHub](https://github.com/innoq/iqvoc) | 2020 
-| [VocBench](http://vocbench.uniroma2.it/) | Web  | yes | yes | Java | BSD | [Bitbucket](https://bitbucket.org/art-uniroma2/vocbench3/)  | 2020
+| [VocBench](http://vocbench.uniroma2.it/) | Web  | yes | yes | Java/JavaScript | BSD | [Bitbucket](https://bitbucket.org/art-uniroma2/vocbench3/)  | 2020
 | [Ginco](http://culturecommunication.github.io/ginco/) | Web | yes | yes | Java | CeCILL | [GitHub](https://github.com/culturecommunication/ginco) | 2016 
 | [Web Protégé](http://protegewiki.stanford.edu/wiki/WebProtege) | Web | yes | [no](https://github.com/protegeproject/webprotege/issues/380) | Java | BSD | [GitHub](http://github.com/protegeproject/webprotege) | 2020 
 | [VoCol](https://www.vocoreg.com/) | Web | yes | no | JavaScript | MIT | [GitHub](https://github.com/vocol/vocol) | 2020
@@ -43,7 +43,7 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [OpenSKOS](http://openskos.org/) | Web | no | yes | PHP | GPL | [GitHub](https://github.com/OpenSKOS/OpenSKOS) | 2020 
 | Django Controlled Vocabularies | Web | no | no | Python | BSD | [GitHub](https://github.com/unt-libraries/django-controlled-vocabularies) | 2020 
 | [Cocoda](https://coli-conc.gbv.de/cocoda/) | Web | no | no | JavaScript | MIT | [GitHub](https://github.com/gbv/cocoda) | 2020
-| jskos-server | Web | yes | yes | JavaScript | MIT | [GitHub](https://github.com/gbv/jskos-server) | 2020
+| [JSKOS Server](https://github.com/gbv/jskos-server) | Web | yes | yes | JavaScript | MIT | [GitHub](https://github.com/gbv/jskos-server) | 2020
 | [OpenTheso](https://opentheso.hypotheses.org/) | Web | yes | ? | Java | GPL | [GitHub](https://github.com/miledrousset/Opentheso2) | 2020
 | [SKOS Play](http://labs.sparna.fr/skos-play/about) | Web | no | no | Java | CC-BY-SA | [Bitbucket](https://bitbucket.org/tfrancart/sparna) | 2018 
 | [SISSVoc](http://www.sissvoc.info/) | Web | no | yes | XSLT | Apache | [GitHub](https://github.com/SISS/sissvoc) | 2019 
@@ -51,7 +51,9 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [SkoHub Vocabs](https://github.com/skohub-io/skohub-vocabs) | Web | yes | yes | JavaScript | Apache | [GitHub](https://github.com/skohub-io/skohub-vocabs) | 2020
 | [Skosify](http://skosify.readthedocs.io/) | CLI | no | yes | Python | MIT | [GitHub](https://github.com/NatLibFi/Skosify) | 2020
 | [PoolParty Thesaurus Server](https://www.poolparty.biz/poolparty-thesaurus-manager) | Web | yes | yes | Java | Closed Source | |
-| [qSKOS](https://github.com/cmader/qSKOS/) | CLI | no | yes | Java | GPL | [GitHub](https://github.com/cmader/qSKOS/) | 2018 |
+| [qSKOS](https://github.com/cmader/qSKOS/) | CLI | no | yes | Java | GPL | [GitHub](https://github.com/cmader/qSKOS/) | 2018
+| [Jekyll RDF](https://github.com/AKSW/jekyll-rdf) | Web | no | yes | Ruby | MIT | [GitHub](https://github.com/AKSW/jekyll-rdf) | 2021
+| [ShowVoc](https://bitbucket.org/art-uniroma2/showvoc/) | Web | no | no | JavaScript | ? | [Bitbucket](https://bitbucket.org/art-uniroma2/showvoc/) | 2021
 
 More to add:
 
