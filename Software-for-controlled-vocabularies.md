@@ -51,7 +51,7 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [SkoHub Vocabs](https://github.com/skohub-io/skohub-vocabs) | Web | yes | yes | JavaScript | Apache | [GitHub](https://github.com/skohub-io/skohub-vocabs) | 2020
 | [Skosify](http://skosify.readthedocs.io/) | CLI | no | yes | Python | MIT | [GitHub](https://github.com/NatLibFi/Skosify) | 2020
 | [PoolParty Thesaurus Server](https://www.poolparty.biz/poolparty-thesaurus-manager) | Web | yes | yes | Java | Closed Source | |
-| [qSKOS](https://github.com/cmader/qSKOS/) | CLI | no | yes | Java | GPL | 2018 |
+| [qSKOS](https://github.com/cmader/qSKOS/) | CLI | no | yes | Java | GPL | [GitHub](https://github.com/cmader/qSKOS/) | 2018 |
 
 More to add:
 
