@@ -54,7 +54,6 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [SKOS Editor](http://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-015-0043-z) | Web | yes | yes | Java | LGPL | [GitHub](https://github.com/Blulab-Utah/SKOSEditor) | 2016 
 | [ASKOSI](http://www.askosi.org/) | Web | no | ? | Java | GPL | [Archive](http://www.askosi.org/example/) | 2011
 | [PoolParty Thesaurus Server](https://www.poolparty.biz/poolparty-thesaurus-manager) | Web | yes | yes | Java | Closed Source | |
-| [Aristotle Metadata Registry](http://aristotlemetadata.com/) | Web | yes | yes | Python/Django | Closed Source | [Github](https://github.com/Aristotle-Metadata-Enterprises/) | 2021
 
 More to add:
 
