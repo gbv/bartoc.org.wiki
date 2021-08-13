@@ -54,6 +54,7 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [qSKOS](https://github.com/cmader/qSKOS/) | CLI | no | yes | Java | GPL | [GitHub](https://github.com/cmader/qSKOS/) | 2018
 | [Jekyll RDF](https://github.com/AKSW/jekyll-rdf) | Web | no | yes | Ruby | MIT | [GitHub](https://github.com/AKSW/jekyll-rdf) | 2021
 | [ShowVoc](https://bitbucket.org/art-uniroma2/showvoc/) | Web | no | no | JavaScript | ? | [Bitbucket](https://bitbucket.org/art-uniroma2/showvoc/) | 2021
+| [Ontology Look-up Service (OLS)](https://github.com/EBISPOT/OLS) | Web | no | yes | JavaScript & Java | Apache | [GitHub](https://github.com/EBISPOT/OLS) | 2021
 
 More to add:
 
