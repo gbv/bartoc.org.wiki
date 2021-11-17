@@ -47,6 +47,7 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [VocExcel](https://vocexcel.surroundaustralia.com/) | Web | no | no | Python | GPL | [GitHub](https://github.com/surroundaustralia/VocExcel) | 2021
 | [VocPrez](https://github.com/RDFLib/VocPrez) | Web | no | yes | Python | GPL | [GitHub](https://github.com/RDFLib/VocPrez/) | 2021
 | [PoolParty Thesaurus Server](https://www.poolparty.biz/poolparty-thesaurus-manager) | Web | yes | yes | Java | Closed Source | - | 2021
+| [VocPub Profile](https://surroundaustralia.github.io/vocpub-profile/profile.html) | RDF | no | no | SHACL | CC0 | [GitHub](https://github.com/surroundaustralia/vocpub-profile) | 2021
 | [Skosify](http://skosify.readthedocs.io/) | CLI | no | yes | Python | MIT | [GitHub](https://github.com/NatLibFi/Skosify) | 2020
 | [OpenSKOS](http://openskos.org/) | Web | no | yes | PHP | GPL | [GitHub](https://github.com/OpenSKOS/OpenSKOS) | 2020
 | [SISSVoc](http://www.sissvoc.info/) | Web | no | yes | XSLT | Apache | [GitHub](https://github.com/SISS/sissvoc) | 2019 
@@ -56,6 +57,7 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | SKOSjs | Web | yes | no | JavaScript | Apache | [GitHub](https://github.com/tkurz/skosjs) | 2017 
 | [SKOS Editor](http://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-015-0043-z) | Web | yes | yes | Java | LGPL | [GitHub](https://github.com/Blulab-Utah/SKOSEditor) | 2016 
 | [ASKOSI](http://www.askosi.org/) | Web | no | ? | Java | GPL | [Archive](http://www.askosi.org/example/) | 2011
+| [ThManager](https://thmanager.sourceforge.io/) | ? | yes | ? | Java | LGPL | [SourceForge](https://sourceforge.net/projects/thmanager/) | 2006
 
 More to add:
 
