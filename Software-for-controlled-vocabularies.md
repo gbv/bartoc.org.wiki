@@ -79,3 +79,8 @@ The following software products support editing, viewing and/or analyzing contro
 | [Protégé](https://protege.stanford.edu/) | Java | yes | ? | Java | BSD | [GitHub](https://github.com/protegeproject/protege) | 2021
 | [excel2rdf](https://github.com/edmondchuc/excel2rdf) | - | yes | no | Python | GPL | [GitHub](https://github.com/edmondchuc/excel2rdf) | 2021
 | [TopBraid Composer](https://www.topquadrant.com/products/topbraid-composer/) | ? | yes | ? | ? | Closed Source | - | 2021
+
+Other generic software also used to manage controlled vocabularies:
+
+* Excel, Google Sheets or other spreadsheet software
+* Drupal
