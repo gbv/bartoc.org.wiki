@@ -44,6 +44,9 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [Jekyll RDF](https://github.com/AKSW/jekyll-rdf) | Web | no | yes | Ruby | MIT | [GitHub](https://github.com/AKSW/jekyll-rdf) | 2021
 | [ShowVoc](https://bitbucket.org/art-uniroma2/showvoc/) | Web | no | no | JavaScript | ? | [Bitbucket](https://bitbucket.org/art-uniroma2/showvoc/) | 2021
 | [Ontology Look-up Service (OLS)](https://github.com/EBISPOT/OLS) | Web | no | yes | JavaScript & Java | Apache | [GitHub](https://github.com/EBISPOT/OLS) | 2021
+| [VocExcel](https://vocexcel.surroundaustralia.com/) | Web | no | no | Python | GPL | [GitHub](https://github.com/surroundaustralia/VocExcel) | 2021
+| [VocPrez](https://github.com/RDFLib/VocPrez) | Web | no | yes | Python | GPL | [GitHub](https://github.com/RDFLib/VocPrez/) | 2021
+| [PoolParty Thesaurus Server](https://www.poolparty.biz/poolparty-thesaurus-manager) | Web | yes | yes | Java | Closed Source | - | 2021
 | [Skosify](http://skosify.readthedocs.io/) | CLI | no | yes | Python | MIT | [GitHub](https://github.com/NatLibFi/Skosify) | 2020
 | [OpenSKOS](http://openskos.org/) | Web | no | yes | PHP | GPL | [GitHub](https://github.com/OpenSKOS/OpenSKOS) | 2020
 | [SISSVoc](http://www.sissvoc.info/) | Web | no | yes | XSLT | Apache | [GitHub](https://github.com/SISS/sissvoc) | 2019 
@@ -53,13 +56,14 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | SKOSjs | Web | yes | no | JavaScript | Apache | [GitHub](https://github.com/tkurz/skosjs) | 2017 
 | [SKOS Editor](http://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-015-0043-z) | Web | yes | yes | Java | LGPL | [GitHub](https://github.com/Blulab-Utah/SKOSEditor) | 2016 
 | [ASKOSI](http://www.askosi.org/) | Web | no | ? | Java | GPL | [Archive](http://www.askosi.org/example/) | 2011
-| [PoolParty Thesaurus Server](https://www.poolparty.biz/poolparty-thesaurus-manager) | Web | yes | yes | Java | Closed Source | |
 
 More to add:
 
 * [atramhasis](http://atramhasis.readthedocs.org/)
 * [HIVE Vocabulary Server](https://github.com/MetadataResearchCenter/hive-mrc)
 * [OntoBee](https://github.com/OntoZoo/ontobee)
+* [OntoServer](https://ontoserver.csiro.au/) (Closed source, free in Australia)
+
 
 ## Related software
 
@@ -68,5 +72,8 @@ The following software products support editing, viewing and/or analyzing contro
 | Name & URL | OS | edit | api | language | license | repository | update |
 |--|--|--|--|--|--|--|--|
 | [Aristotle Metadata Registry](http://aristotlemetadata.com/) | Web | yes | yes | Python/Django | Closed Source | [Github](https://github.com/Aristotle-Metadata-Enterprises/) | 2021 
-| [PoolParty Semantic Suite](https://www.poolparty.biz/product-overview) | ? | yes | ? | ? | Closed Source | ? | 
-| [Apelon TermManager](https://www.apelon.com/solutions/terminology-tooling/termmanager) | Web | mappings | ? | ? | Closed Source |
+| [PoolParty Semantic Suite](https://www.poolparty.biz/product-overview) | ? | yes | ? | ? | Closed Source | - | 
+| [Apelon TermManager](https://www.apelon.com/solutions/terminology-tooling/termmanager) | Web | mappings | ? | ? | Closed Source | - | 2021
+| [Protégé](https://protege.stanford.edu/) | Java | yes | ? | Java | BSD | [GitHub](https://github.com/protegeproject/protege) | 2021
+| [excel2rdf](https://github.com/edmondchuc/excel2rdf) | - | yes | no | Python | GPL | [GitHub](https://github.com/edmondchuc/excel2rdf) | 2021
+| [TopBraid Composer](https://www.topquadrant.com/products/topbraid-composer/) | ? | yes | ? | ? | Closed Source | - | 2021
