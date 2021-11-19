@@ -65,7 +65,7 @@ More to add:
 * [HIVE Vocabulary Server](https://github.com/MetadataResearchCenter/hive-mrc)
 * [OntoBee](https://github.com/OntoZoo/ontobee)
 * [OntoServer](https://ontoserver.csiro.au/) (Closed source, free in Australia)
-
+* [OntoPortal Appliance](https://ontoportal.github.io/administration/)
 
 ## Related software
 
