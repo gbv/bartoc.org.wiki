@@ -42,7 +42,7 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [OpenTheso](https://opentheso.hypotheses.org/) | Web | yes | ? | Java | GPL | [GitHub](https://github.com/miledrousset/Opentheso2) | 2021
 | [SkoHub Vocabs](https://github.com/skohub-io/skohub-vocabs) | Web | yes | yes | JavaScript | Apache | [GitHub](https://github.com/skohub-io/skohub-vocabs) | 2021
 | [Jekyll RDF](https://github.com/AKSW/jekyll-rdf) | Web | no | yes | Ruby | MIT | [GitHub](https://github.com/AKSW/jekyll-rdf) | 2021
-| [ShowVoc](http://showvoc.uniroma2.it/) | Web | no | no | JavaScript | ? | [Bitbucket](https://bitbucket.org/art-uniroma2/showvoc/) | 2022
+| [ShowVoc](http://showvoc.uniroma2.it/) | Web | no | no | JavaScript | BSD | [Bitbucket](https://bitbucket.org/art-uniroma2/showvoc/) | 2022
 | [Ontology Look-up Service (OLS)](https://github.com/EBISPOT/OLS) | Web | no | yes | JavaScript & Java | Apache | [GitHub](https://github.com/EBISPOT/OLS) | 2021
 | [VocExcel](https://vocexcel.surroundaustralia.com/) | Web | no | no | Python | GPL | [GitHub](https://github.com/surroundaustralia/VocExcel) | 2021
 | [VocPrez](https://github.com/RDFLib/VocPrez) | Web | no | yes | Python | GPL | [GitHub](https://github.com/RDFLib/VocPrez/) | 2021
