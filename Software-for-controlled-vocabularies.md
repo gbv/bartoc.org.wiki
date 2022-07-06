@@ -44,6 +44,8 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [Jekyll RDF](https://github.com/AKSW/jekyll-rdf) | Web | no | yes | Ruby | MIT | [GitHub](https://github.com/AKSW/jekyll-rdf) | 2021
 | [ShowVoc](http://showvoc.uniroma2.it/) | Web | no | no | JavaScript | BSD | [Bitbucket](https://bitbucket.org/art-uniroma2/showvoc/) | 2022
 | [Ontology Look-up Service (OLS)](https://github.com/EBISPOT/OLS) | Web | no | yes | JavaScript & Java | Apache | [GitHub](https://github.com/EBISPOT/OLS) | 2021
+| [OntoPortal Appliance](https://ontoportal.github.io/administration/) | Web | ? | yes | ? | closed source? | ? 
+| [Vocabseditor](https://vocabseditor.acdh.oeaw.ac.at/) | Web | yes | no | Python | MIT | [GitHub](https://github.com/acdh-oeaw/vocabseditor) | 2022
 | [VocExcel](https://vocexcel.surroundaustralia.com/) | Web | no | no | Python | GPL | [GitHub](https://github.com/surroundaustralia/VocExcel) | 2021
 | [VocPrez](https://github.com/RDFLib/VocPrez) | Web | no | yes | Python | GPL | [GitHub](https://github.com/RDFLib/VocPrez/) | 2021
 | [PoolParty Thesaurus Server](https://www.poolparty.biz/poolparty-thesaurus-manager) | Web | yes | yes | Java | Closed Source | - | 2021
@@ -65,7 +67,7 @@ More to add:
 * [HIVE Vocabulary Server](https://github.com/MetadataResearchCenter/hive-mrc)
 * [OntoBee](https://github.com/OntoZoo/ontobee)
 * [OntoServer](https://ontoserver.csiro.au/) (Closed source, free in Australia)
-* [OntoPortal Appliance](https://ontoportal.github.io/administration/)
+
 
 ## Related software
 
