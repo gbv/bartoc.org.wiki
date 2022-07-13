@@ -33,7 +33,7 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [TemaTres](http://vocabularyserver.com/) | Web | yes | yes | PHP | GPL | [GitHub](https://github.com/tematres/TemaTres-Vocabulary-Server)  | 2022
 | [iQvoc](http://iqvoc.net/) | Web | yes | yes | Ruby | Apache | [GitHub](https://github.com/innoq/iqvoc) | 2022 
 | [VocBench](http://vocbench.uniroma2.it/) | Web  | yes | yes | Java & JavaScript | BSD | [Bitbucket](https://bitbucket.org/art-uniroma2/vocbench3/)  | 2022
-| [Web Protégé](http://protegewiki.stanford.edu/wiki/WebProtege) | Web | yes | [no](https://github.com/protegeproject/webprotege/issues/380) | Java | BSD | [GitHub](http://github.com/protegeproject/webprotege) | 2021 
+| [Web Protégé](http://protegewiki.stanford.edu/wiki/WebProtege) | Web | yes | [no](https://github.com/protegeproject/webprotege/issues/380) | Java | BSD | [GitHub](http://github.com/protegeproject/webprotege) | 2022 
 | [Skosmos](http://skosmos.org/) | Web | no | yes | PHP | MIT | [GitHub](https://github.com/NatLibFi/Skosmos) | 2022
 | [VoCol](https://www.vocoreg.com/) | Web | yes | no | JavaScript | MIT | [GitHub](https://github.com/vocol/vocol) | 2021
 | Django Controlled Vocabularies | Web | no | no | Python | BSD | [GitHub](https://github.com/unt-libraries/django-controlled-vocabularies) | 2022 
