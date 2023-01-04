@@ -60,10 +60,10 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [SKOS Editor](http://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-015-0043-z) | Web | yes | yes | Java | LGPL | [GitHub](https://github.com/Blulab-Utah/SKOSEditor) | 2016 
 | [ASKOSI](http://www.askosi.org/) | Web | no | ? | Java | GPL | [Archive](http://www.askosi.org/example/) | 2011
 | [ThManager](https://thmanager.sourceforge.io/) | ? | yes | ? | Java | LGPL | [SourceForge](https://sourceforge.net/projects/thmanager/) | 2006
+| [Atramhasis](http://atramhasis.readthedocs.org/) | Web | yes | yes | Python | GPL | [GitHub](https://github.com/OnroerendErfgoed/atramhasis) | 2023
 
 More to add:
 
-* [atramhasis](http://atramhasis.readthedocs.org/)
 * [HIVE Vocabulary Server](https://github.com/MetadataResearchCenter/hive-mrc)
 * [OntoBee](https://github.com/OntoZoo/ontobee)
 * [OntoServer](https://ontoserver.csiro.au/) (Closed source, free in Australia)
