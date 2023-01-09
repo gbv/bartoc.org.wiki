@@ -44,7 +44,7 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [Jekyll RDF](https://github.com/AKSW/jekyll-rdf) | Web | no | yes | Ruby | MIT | [GitHub](https://github.com/AKSW/jekyll-rdf) | 2022
 | [ShowVoc](http://showvoc.uniroma2.it/) | Web | no | no | JavaScript | BSD | [Bitbucket](https://bitbucket.org/art-uniroma2/showvoc/) | 2022
 | [Ontology Look-up Service (OLS)](https://github.com/EBISPOT/OLS) | Web | no | yes | JavaScript & Java | Apache | [GitHub](https://github.com/EBISPOT/OLS) | 2022
-| [OntoPortal Appliance](https://ontoportal.github.io/administration/) | Web | ? | yes | ? | closed source? | ? 
+| [OntoPortal Appliance](https://ontoportal.github.io/administration/) | Web | ? | yes | Ruby | BSD | [GitHub](https://github.com/ontoportal) 
 | [Vocabseditor](https://vocabseditor.acdh.oeaw.ac.at/) | Web | yes | no | Python | MIT | [GitHub](https://github.com/acdh-oeaw/vocabseditor) | 2022
 | [VocExcel](https://vocexcel.surroundaustralia.com/) | Web | no | no | Python | GPL | [GitHub](https://github.com/surroundaustralia/VocExcel) | 2022
 | [VocPrez](https://github.com/RDFLib/VocPrez) | Web | no | yes | Python | GPL | [GitHub](https://github.com/RDFLib/VocPrez/) | 2021
