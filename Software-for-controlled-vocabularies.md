@@ -61,6 +61,7 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [ASKOSI](http://www.askosi.org/) | Web | no | ? | Java | GPL | [Archive](http://www.askosi.org/example/) | 2011
 | [ThManager](https://thmanager.sourceforge.io/) | ? | yes | ? | Java | LGPL | [SourceForge](https://sourceforge.net/projects/thmanager/) | 2006
 | [Atramhasis](http://atramhasis.readthedocs.org/) | Web | yes | yes | Python | GPL | [GitHub](https://github.com/OnroerendErfgoed/atramhasis) | 2023
+| [Snowstorm](https://github.com/IHTSDO/snowstorm) | Web | no | yes | Java | Apache | [GitHub](https://github.com/IHTSDO/snowstorm) | 2023 
 
 More to add:
 
