@@ -62,6 +62,7 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [ThManager](https://thmanager.sourceforge.io/) | ? | yes | ? | Java | LGPL | [SourceForge](https://sourceforge.net/projects/thmanager/) | 2006
 | [Atramhasis](http://atramhasis.readthedocs.org/) | Web | yes | yes | Python | GPL | [GitHub](https://github.com/OnroerendErfgoed/atramhasis) | 2023
 | [Snowstorm](https://github.com/IHTSDO/snowstorm) | Web | no | yes | Java | Apache | [GitHub](https://github.com/IHTSDO/snowstorm) | 2023 
+| [Network of Terms](https://github.com/netwerk-digitaal-erfgoed/network-of-terms#readme) | Web | no | yes | Typescript | EUPL | [GitHub](https://github.com/netwerk-digitaal-erfgoed/network-of-terms) | 2023
 
 More to add:
 
