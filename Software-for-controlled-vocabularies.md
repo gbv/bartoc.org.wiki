@@ -28,27 +28,30 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 
 | Name & URL | OS | edit | api | language | license | repository |update |
 |--|--|--|--|--|--|--|--| 
-| [Semantic MediaWiki](https://www.semantic-mediawiki.org) | Web | yes | yes | PHP | GPL | [GitHub](https://github.com/SemanticMediaWiki/SemanticMediaWiki/) | 2022 
-| [Wikibase](http://wikiba.se/) | Web | yes | yes | PHP | GPL | [Wikimedia](https://gerrit.wikimedia.org/g/mediawiki/extensions/Wikibase) | 2022 
-| [TemaTres](http://vocabularyserver.com/) | Web | yes | yes | PHP | GPL | [GitHub](https://github.com/tematres/TemaTres-Vocabulary-Server)  | 2022
-| [iQvoc](http://iqvoc.net/) | Web | yes | yes | Ruby | Apache | [GitHub](https://github.com/innoq/iqvoc) | 2022 
-| [VocBench](http://vocbench.uniroma2.it/) | Web  | yes | yes | Java & JavaScript | BSD | [Bitbucket](https://bitbucket.org/art-uniroma2/vocbench3/)  | 2022
-| [Web Protégé](http://protegewiki.stanford.edu/wiki/WebProtege) | Web | yes | [no](https://github.com/protegeproject/webprotege/issues/380) | Java | BSD | [GitHub](http://github.com/protegeproject/webprotege) | 2022 
-| [Skosmos](http://skosmos.org/) | Web | no | yes | PHP | MIT | [GitHub](https://github.com/NatLibFi/Skosmos) | 2022
-| [VoCol](https://www.vocoreg.com/) | Web | yes | no | JavaScript | MIT | [GitHub](https://github.com/vocol/vocol) | 2021
-| Django Controlled Vocabularies | Web | no | no | Python | BSD | [GitHub](https://github.com/unt-libraries/django-controlled-vocabularies) | 2022 
-| [Cocoda](https://coli-conc.gbv.de/cocoda/) | Web | no | no | JavaScript | MIT | [GitHub](https://github.com/gbv/cocoda) | 2022
-| [JSKOS Server](https://github.com/gbv/jskos-server) | Web | yes | yes | JavaScript | MIT | [GitHub](https://github.com/gbv/jskos-server) | 2022
-| [OpenTheso](https://opentheso.hypotheses.org/) | Web | yes | ? | Java | GPL | [GitHub](https://github.com/miledrousset/Opentheso2) | 2022
+| [Semantic MediaWiki](https://www.semantic-mediawiki.org) | Web | yes | yes | PHP | GPL | [GitHub](https://github.com/SemanticMediaWiki/SemanticMediaWiki/) | 2023 
+| [Wikibase](http://wikiba.se/) | Web | yes | yes | PHP | GPL | [Wikimedia](https://gerrit.wikimedia.org/g/mediawiki/extensions/Wikibase) | 2023 
+| [TemaTres](http://vocabularyserver.com/) | Web | yes | yes | PHP | GPL | [GitHub](https://github.com/tematres/TemaTres-Vocabulary-Server)  | 2023
+| [iQvoc](http://iqvoc.net/) | Web | yes | yes | Ruby | Apache | [GitHub](https://github.com/innoq/iqvoc) | 2023 
+| [VocBench](http://vocbench.uniroma2.it/) | Web  | yes | yes | Java & JavaScript | BSD | [Bitbucket](https://bitbucket.org/art-uniroma2/vocbench3/)  | 2023
+| [Skosmos](http://skosmos.org/) | Web | no | yes | PHP | MIT | [GitHub](https://github.com/NatLibFi/Skosmos) | 2023
+| [Cocoda](https://coli-conc.gbv.de/cocoda/) | Web | no | no | JavaScript | MIT | [GitHub](https://github.com/gbv/cocoda) | 2023
+| [JSKOS Server](https://github.com/gbv/jskos-server) | Web | yes | yes | JavaScript | MIT | [GitHub](https://github.com/gbv/jskos-server) | 2023
 | [SkoHub Vocabs](https://github.com/skohub-io/skohub-vocabs) | Web | yes | yes | JavaScript | Apache | [GitHub](https://github.com/skohub-io/skohub-vocabs) | 2022
-| [Jekyll RDF](https://github.com/AKSW/jekyll-rdf) | Web | no | yes | Ruby | MIT | [GitHub](https://github.com/AKSW/jekyll-rdf) | 2022
-| [ShowVoc](http://showvoc.uniroma2.it/) | Web | no | no | JavaScript | BSD | [Bitbucket](https://bitbucket.org/art-uniroma2/showvoc/) | 2022
-| [Ontology Look-up Service (OLS)](https://github.com/EBISPOT/OLS) | Web | no | yes | JavaScript & Java | Apache | [GitHub](https://github.com/EBISPOT/OLS) | 2022
-| [OntoPortal Appliance](https://ontoportal.github.io/administration/) | Web | ? | yes | Ruby | BSD | [GitHub](https://github.com/ontoportal) 
+| [OpenTheso](https://opentheso.hypotheses.org/) | Web | yes | ? | Java | GPL | [GitHub](https://github.com/miledrousset/Opentheso2) | 2023
+| [Jekyll RDF](https://github.com/AKSW/jekyll-rdf) | Web | no | yes | Ruby | MIT | [GitHub](https://github.com/AKSW/jekyll-rdf) | 2023
+| [Ontology Look-up Service (OLS)](https://github.com/EBISPOT/ols4) | Web | no | yes | JavaScript & Java | Apache | [GitHub](https://github.com/EBISPOT/OLS) | 2023
+| [OntoPortal Appliance](https://ontoportal.github.io/administration/) | Web | ? | yes | Ruby | BSD | [GitHub](https://github.com/ontoportal) | 2023
+| [ShowVoc](http://showvoc.uniroma2.it/) | Web | no | no | JavaScript | BSD | [Bitbucket](https://bitbucket.org/art-uniroma2/showvoc/) | 2023
+| [VocExcel](https://vocexcel.surroundaustralia.com/) | Web | no | no | Python | GPL | [GitHub](https://github.com/RDFLib/VocExcel) | 2023
+| [PoolParty Thesaurus Server](https://www.poolparty.biz/poolparty-thesaurus-manager) | Web | yes | yes | Java | Closed Source | - | 2023
+| [Atramhasis](http://atramhasis.readthedocs.org/) | Web | yes | yes | Python | GPL | [GitHub](https://github.com/OnroerendErfgoed/atramhasis) | 2023
+| [Snowstorm](https://github.com/IHTSDO/snowstorm) | Web | no | yes | Java | Apache | [GitHub](https://github.com/IHTSDO/snowstorm) | 2023 
+| [Network of Terms](https://github.com/netwerk-digitaal-erfgoed/network-of-terms#readme) | Web | no | yes | Typescript | EUPL | [GitHub](https://github.com/netwerk-digitaal-erfgoed/network-of-terms) | 2023
+| [Web Protégé](http://protegewiki.stanford.edu/wiki/WebProtege) | Web | yes | [no](https://github.com/protegeproject/webprotege/issues/380) | Java | BSD | [GitHub](http://github.com/protegeproject/webprotege) | 2022
+| [VoCol](https://www.vocoreg.com/) | Web | yes | no | JavaScript | MIT | [GitHub](https://github.com/vocol/vocol) | 2021
+| Django Controlled Vocabularies | Web | no | no | Python | BSD | [GitHub](https://github.com/unt-libraries/django-controlled-vocabularies) | 2022
 | [Vocabseditor](https://vocabseditor.acdh.oeaw.ac.at/) | Web | yes | no | Python | MIT | [GitHub](https://github.com/acdh-oeaw/vocabseditor) | 2022
-| [VocExcel](https://vocexcel.surroundaustralia.com/) | Web | no | no | Python | GPL | [GitHub](https://github.com/surroundaustralia/VocExcel) | 2022
 | [VocPrez](https://github.com/RDFLib/VocPrez) | Web | no | yes | Python | GPL | [GitHub](https://github.com/RDFLib/VocPrez/) | 2021
-| [PoolParty Thesaurus Server](https://www.poolparty.biz/poolparty-thesaurus-manager) | Web | yes | yes | Java | Closed Source | - | 2022
 | [VocPub Profile](https://surroundaustralia.github.io/vocpub-profile/profile.html) | RDF | no | no | SHACL | CC0 | [GitHub](https://github.com/surroundaustralia/vocpub-profile) | 2022
 | [Skosify](http://skosify.readthedocs.io/) | CLI | no | yes | Python | MIT | [GitHub](https://github.com/NatLibFi/Skosify) | 2021
 | [OpenSKOS](http://openskos.org/) | Web | no | yes | PHP | GPL | [GitHub](https://github.com/OpenSKOS/OpenSKOS) | 2020
@@ -60,16 +63,13 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [SKOS Editor](http://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-015-0043-z) | Web | yes | yes | Java | LGPL | [GitHub](https://github.com/Blulab-Utah/SKOSEditor) | 2016 
 | [ASKOSI](http://www.askosi.org/) | Web | no | ? | Java | GPL | [Archive](http://www.askosi.org/example/) | 2011
 | [ThManager](https://thmanager.sourceforge.io/) | ? | yes | ? | Java | LGPL | [SourceForge](https://sourceforge.net/projects/thmanager/) | 2006
-| [Atramhasis](http://atramhasis.readthedocs.org/) | Web | yes | yes | Python | GPL | [GitHub](https://github.com/OnroerendErfgoed/atramhasis) | 2023
-| [Snowstorm](https://github.com/IHTSDO/snowstorm) | Web | no | yes | Java | Apache | [GitHub](https://github.com/IHTSDO/snowstorm) | 2023 
-| [Network of Terms](https://github.com/netwerk-digitaal-erfgoed/network-of-terms#readme) | Web | no | yes | Typescript | EUPL | [GitHub](https://github.com/netwerk-digitaal-erfgoed/network-of-terms) | 2023
+| sheet2rdf | ? | yes | ? | Python | Apache | [GitHub](https://github.com/fair-data-collective/sheet2rdf) | 2021
 
 More to add:
 
-* [HIVE Vocabulary Server](https://github.com/MetadataResearchCenter/hive-mrc)
-* [OntoBee](https://github.com/OntoZoo/ontobee)
+* [OntoBee](https://github.com/OntoZoo/ontobee) (2018)
+* [HIVE Vocabulary Server](https://github.com/MetadataResearchCenter/hive-mrc) (2015)
 * [OntoServer](https://ontoserver.csiro.au/) (Closed source, free in Australia)
-* [sheet2rdf](https://github.com/fair-data-collective/sheet2rdf)
 
 ## Related software
 
