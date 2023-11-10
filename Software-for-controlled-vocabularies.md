@@ -37,7 +37,7 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 | [Cocoda](https://coli-conc.gbv.de/cocoda/) | Web | no | no | JavaScript | MIT | [GitHub](https://github.com/gbv/cocoda) | 2023
 | [JSKOS Server](https://github.com/gbv/jskos-server) | Web | yes | yes | JavaScript | MIT | [GitHub](https://github.com/gbv/jskos-server) | 2023
 | [SkoHub Vocabs](https://github.com/skohub-io/skohub-vocabs) | Web | yes | yes | JavaScript | Apache | [GitHub](https://github.com/skohub-io/skohub-vocabs) | 2022
-| [OpenTheso](https://opentheso.hypotheses.org/) | Web | yes | ? | Java | GPL | [GitHub](https://github.com/miledrousset/Opentheso2) | 2023
+| [OpenTheso](https://opentheso.hypotheses.org/) | Web | yes | yes | Java | GPL | [GitHub](https://github.com/miledrousset/Opentheso2) | 2023
 | [Jekyll RDF](https://github.com/AKSW/jekyll-rdf) | Web | no | yes | Ruby | MIT | [GitHub](https://github.com/AKSW/jekyll-rdf) | 2023
 | [Ontology Look-up Service (OLS)](https://github.com/EBISPOT/ols4) | Web | no | yes | JavaScript & Java | Apache | [GitHub](https://github.com/EBISPOT/OLS) | 2023
 | [OntoPortal Appliance](https://ontoportal.github.io/administration/) | Web | ? | yes | Ruby | BSD | [GitHub](https://github.com/ontoportal) | 2023
