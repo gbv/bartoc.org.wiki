@@ -67,6 +67,8 @@ This wiki page (linked from https://bartoc.gbv.de/software) is be used to collec
 
 More to add:
 
+* [xTree](https://xtree-public.digicult-verbund.de/)
+* [DANTE](https://doi.org/10.11588/akmb.2018.1.63475)
 * [OntoBee](https://github.com/OntoZoo/ontobee) (2018)
 * [HIVE Vocabulary Server](https://github.com/MetadataResearchCenter/hive-mrc) (2015)
 * [OntoServer](https://ontoserver.csiro.au/) (Closed source, free in Australia)
