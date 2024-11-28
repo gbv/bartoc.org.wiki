@@ -72,6 +72,7 @@ More to add:
 * [OntoBee](https://github.com/OntoZoo/ontobee) (2018)
 * [HIVE Vocabulary Server](https://github.com/MetadataResearchCenter/hive-mrc) (2015)
 * [OntoServer](https://ontoserver.csiro.au/) (Closed source, free in Australia)
+* TermCurator (developed to translate MeSH)
 
 ## Related software
 
@@ -90,3 +91,4 @@ Other generic software also used to manage controlled vocabularies:
 
 * Excel, Google Sheets or other spreadsheet software
 * Drupal
+* [Scripts to analyze concept drift](https://github.com/Multilingual-LGBTQIA-Vocabularies/Examing_LGBTQ_Concepts)
