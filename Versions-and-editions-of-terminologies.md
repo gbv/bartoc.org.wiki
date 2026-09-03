@@ -10,7 +10,7 @@ Some terminologies don't have editions because they never have been changed or b
 
 ## Terminologies with regular versions or editions
 
-If we know about a terminology with multiple versions or editions *before* the terminology is registered in BARTOC, we can create one main record for the general "abstract" terminology and individual version records for each version. In this case the main record does *not* refer to any individual version or state of the terminology, so it MUST NOT have APIs or distributions.
+If we know about a terminology with multiple versions or editions *before* the terminology is registered in BARTOC, we can create one main record for the general "abstract" terminology and individual version records for each version. In this case the main record does *not* refer to any individual version or state of the terminology, so it MUST NOT have APIs, distributions, nor field `version`.
 
 ## Later introduction of versions
 
